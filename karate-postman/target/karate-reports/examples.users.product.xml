@@ -1,0 +1,32 @@
+<testsuite failures="0" name="examples/users/product.feature" skipped="0" tests="4" time="0.024513"><testcase classname="examples.users.product" name="Checking products endpoint" time="0.005019"><system-out>Given url 'http://localhost:8080' ......................................... passed
+And path 'products' ....................................................... passed
+When method get ........................................................... passed
+Then status 200 ........................................................... passed
+And match responseType == 'json' .......................................... passed
+And assert response.length &gt; 1 ............................................ passed
+</system-out></testcase>
+<testcase classname="examples.users.product" name="Checking first element from json response products endpoint" time="0.005997"><system-out>Given url 'http://localhost:8080' ......................................... passed
+And path 'products' ....................................................... passed
+When method get ........................................................... passed
+Then status 200 ........................................................... passed
+And match responseType == 'json' .......................................... passed
+And match response[0] == {id:'#number',name:'#string',price:'#number',stock:'#present'} . passed
+</system-out></testcase>
+<testcase classname="examples.users.product" name="Checking an array from json response products endpoint" time="0.007871"><system-out>Given url 'http://localhost:8080' ......................................... passed
+And path 'products' ....................................................... passed
+When method get ........................................................... passed
+Then status 200 ........................................................... passed
+And match responseType == 'json' .......................................... passed
+And match each response == {id:'#number',name:'#string',price:'#number',stock:'#present'} . passed
+* print "RESPONSE:", response ............................................. passed
+</system-out></testcase>
+<testcase classname="examples.users.product" name="Checking create product endpoint" time="0.005625"><system-out>Given url 'http://localhost:8080' ......................................... passed
+And path 'products' ....................................................... passed
+And request { id: 101, name: 'Smartphone Pro X', price: 899.99, stock: 150 } . passed
+When method post .......................................................... passed
+Then status 201 ........................................................... passed
+And match responseType == 'json' .......................................... passed
+And match response == {id:'#number',name:'#string',price:'#number',stock:'#present'} . passed
+* print "RESPONSE:", response ............................................. passed
+</system-out></testcase>
+</testsuite>

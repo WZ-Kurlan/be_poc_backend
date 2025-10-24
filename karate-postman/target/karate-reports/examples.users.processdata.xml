@@ -1,0 +1,6 @@
+<testsuite failures="0" name="examples/users/processdata.feature" skipped="0" tests="1" time="0.424952"><testcase classname="examples.users.processdata" name="Procesar cada producto usando un loop" time="0.424952"><system-out>* def datos = read('data.csv') ............................................ passed
+* print 'Datos cargados:', datos .......................................... passed
+* def processProduct = .................................................... passed
+* karate.forEach(datos, processProduct) ................................... passed
+</system-out></testcase>
+</testsuite>

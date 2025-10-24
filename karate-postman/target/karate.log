@@ -1,0 +1,196 @@
+14:28:03.980 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+14:28:05.024 [main] INFO  com.intuit.karate - karate.env system property was: null 
+14:28:05.109 [main] INFO  com.intuit.karate - [print] Datos cargados: [
+  {
+    "id": "102",
+    "name": "IPhone 17 Pro",
+    "price": "899.99",
+    "stock": "150"
+  },
+  {
+    "id": "103",
+    "name": "Samsung Galaxy",
+    "price": "588.88",
+    "stock": "110"
+  }
+]
+ 
+14:28:05.135 [main] INFO  com.intuit.karate - [print] Procesando producto desde el loop: {
+  "id": "102",
+  "name": "IPhone 17 Pro",
+  "price": "899.99",
+  "stock": "150"
+}
+ 
+14:28:05.394 [main] DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/products
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 66
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"id":"102","name":"IPhone 17 Pro","price":"899.99","stock":"150"}
+
+14:28:05.446 [main] DEBUG com.intuit.karate - response time in milliseconds: 48
+1 < 201
+1 < Content-Type: application/json;charset=UTF-8
+1 < content-length: 60
+{"id":102,"name":"IPhone 17 Pro","price":899.99,"stock":150}
+
+14:28:05.477 [main] INFO  com.intuit.karate - [print] Procesando producto desde el loop: {
+  "id": "103",
+  "name": "Samsung Galaxy",
+  "price": "588.88",
+  "stock": "110"
+}
+ 
+14:28:05.480 [main] DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/products
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 67
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"id":"103","name":"Samsung Galaxy","price":"588.88","stock":"110"}
+
+14:28:05.481 [main] DEBUG com.intuit.karate - response time in milliseconds: 1
+1 < 201
+1 < Content-Type: application/json;charset=UTF-8
+1 < content-length: 61
+{"id":103,"name":"Samsung Galaxy","price":588.88,"stock":110}
+
+14:28:06.050 [main] INFO  com.intuit.karate - karate.env system property was: null 
+14:28:06.052 [main] DEBUG com.intuit.karate - request:
+1 > GET http://localhost:8080/products
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+
+
+14:28:06.054 [main] DEBUG com.intuit.karate - response time in milliseconds: 1
+1 < 200
+1 < content-length: 104
+1 < Content-Type: application/json;charset=UTF-8
+[{"id":1,"name":"Laptop","price":1200.0,"stock":null},{"id":2,"name":"Mouse","price":25.0,"stock":null}]
+
+14:28:06.063 [main] INFO  com.intuit.karate - karate.env system property was: null 
+14:28:06.065 [main] DEBUG com.intuit.karate - request:
+1 > GET http://localhost:8080/products
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+
+
+14:28:06.066 [main] DEBUG com.intuit.karate - response time in milliseconds: 1
+1 < 200
+1 < content-length: 104
+1 < Content-Type: application/json;charset=UTF-8
+[{"id":1,"name":"Laptop","price":1200.0,"stock":null},{"id":2,"name":"Mouse","price":25.0,"stock":null}]
+
+14:28:06.077 [main] INFO  com.intuit.karate - karate.env system property was: null 
+14:28:06.079 [main] DEBUG com.intuit.karate - request:
+1 > GET http://localhost:8080/products
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+
+
+14:28:06.081 [main] DEBUG com.intuit.karate - response time in milliseconds: 2
+1 < 200
+1 < content-length: 104
+1 < Content-Type: application/json;charset=UTF-8
+[{"id":1,"name":"Laptop","price":1200.0,"stock":null},{"id":2,"name":"Mouse","price":25.0,"stock":null}]
+
+14:28:06.086 [main] INFO  com.intuit.karate - [print] RESPONSE: [
+  {
+    "id": 1,
+    "name": "Laptop",
+    "price": 1200.0,
+    "stock": null
+  },
+  {
+    "id": 2,
+    "name": "Mouse",
+    "price": 25.0,
+    "stock": null
+  }
+]
+ 
+14:28:06.092 [main] INFO  com.intuit.karate - karate.env system property was: null 
+14:28:06.095 [main] DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/products
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 63
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"id":101,"name":"Smartphone Pro X","price":899.99,"stock":150}
+
+14:28:06.096 [main] DEBUG com.intuit.karate - response time in milliseconds: 1
+1 < 201
+1 < Content-Type: application/json;charset=UTF-8
+1 < content-length: 63
+{"id":101,"name":"Smartphone Pro X","price":899.99,"stock":150}
+
+14:28:06.099 [main] INFO  com.intuit.karate - [print] RESPONSE: {
+  "id": 101,
+  "name": "Smartphone Pro X",
+  "price": 899.99,
+  "stock": 150
+}
+ 
+14:28:31.702 [main] DEBUG c.i.k.formats.postman.PostmanUtils - map: {name=productos, request={method=GET, header=[], url={raw=http://localhost:8080/products, protocol=http, host=["localhost"], port=8080, path=["products"]}}, response=[]}
+14:28:31.708 [main] DEBUG c.i.k.formats.postman.PostmanUtils - map: {name=productos, request={method=POST, header=[], body={mode=raw, raw={
+    "id": 1,
+    "nombre": "Laptop",
+    "precio": 1200.0,
+    "stock": null
+}, options={raw={language=json}}}, url={raw=http://localhost:8080/productos, protocol=http, host=["localhost"], port=8080, path=["productos"]}}, response=[]}
+14:40:23.183 [main] DEBUG c.i.k.formats.postman.PostmanUtils - map: {name=productos, request={method=GET, header=[], url={raw=http://localhost:8080/products, protocol=http, host=["localhost"], port=8080, path=["products"]}}, response=[]}
+14:40:23.186 [main] DEBUG c.i.k.formats.postman.PostmanUtils - map: {name=productos, request={method=POST, header=[], body={mode=raw, raw={
+    "id": 1,
+    "nombre": "Laptop",
+    "precio": 1200.0,
+    "stock": null
+}, options={raw={language=json}}}, url={raw=http://localhost:8080/productos, protocol=http, host=["localhost"], port=8080, path=["productos"]}}, response=[]}
+14:01:09.468 [main] DEBUG c.i.k.formats.postman.PostmanUtils - map: {name=productos, request={method=GET, header=[], url={raw=http://localhost:8080/products, protocol=http, host=["localhost"], port=8080, path=["products"]}}, response=[]}
+14:01:09.472 [main] DEBUG c.i.k.formats.postman.PostmanUtils - map: {name=productos, request={method=POST, header=[], body={mode=raw, raw={
+    "id": 1,
+    "nombre": "Laptop",
+    "precio": 1200.0,
+    "stock": null
+}, options={raw={language=json}}}, url={raw=http://localhost:8080/productos, protocol=http, host=["localhost"], port=8080, path=["productos"]}}, response=[]}
+14:02:07.125 [main] DEBUG c.i.k.formats.postman.PostmanUtils - map: {name=productos, request={method=GET, header=[], url={raw=http://localhost:8080/products, protocol=http, host=["localhost"], port=8080, path=["products"]}}, response=[]}
+14:02:07.127 [main] DEBUG c.i.k.formats.postman.PostmanUtils - map: {name=productos, request={method=POST, header=[], body={mode=raw, raw={
+    "id": 1,
+    "nombre": "Laptop",
+    "precio": 1200.0,
+    "stock": null
+}, options={raw={language=json}}}, url={raw=http://localhost:8080/productos, protocol=http, host=["localhost"], port=8080, path=["productos"]}}, response=[]}
+11:39:32.111 [main] DEBUG c.i.k.formats.postman.PostmanUtils - map: {name=productos, request={method=GET, header=[], url={raw=http://localhost:8080/products, protocol=http, host=["localhost"], port=8080, path=["products"]}}, response=[]}
+11:39:32.117 [main] DEBUG c.i.k.formats.postman.PostmanUtils - map: {name=productos, request={method=POST, header=[], body={mode=raw, raw={
+    "id": 1,
+    "nombre": "Laptop",
+    "precio": 1200.0,
+    "stock": null
+}, options={raw={language=json}}}, url={raw=http://localhost:8080/productos, protocol=http, host=["localhost"], port=8080, path=["productos"]}}, response=[]}
+11:40:03.515 [main] DEBUG c.i.k.formats.postman.PostmanUtils - map: {name=productos, request={method=GET, header=[], url={raw=http://localhost:8080/products, protocol=http, host=["localhost"], port=8080, path=["products"]}}, response=[]}
+11:40:03.520 [main] DEBUG c.i.k.formats.postman.PostmanUtils - map: {name=productos, request={method=POST, header=[], body={mode=raw, raw={
+    "id": 1,
+    "nombre": "Laptop",
+    "precio": 1200.0,
+    "stock": null
+}, options={raw={language=json}}}, url={raw=http://localhost:8080/productos, protocol=http, host=["localhost"], port=8080, path=["productos"]}}, response=[]}
+12:26:43.953 [main] DEBUG c.i.k.formats.postman.PostmanUtils - map: {name=productos, request={method=GET, header=[], url={raw=http://localhost:8080/products, protocol=http, host=["localhost"], port=8080, path=["products"]}}, response=[]}
+12:26:43.962 [main] DEBUG c.i.k.formats.postman.PostmanUtils - map: {name=productos, request={method=POST, header=[], body={mode=raw, raw={
+    "id": 1,
+    "nombre": "Laptop",
+    "precio": 1200.0,
+    "stock": null
+}, options={raw={language=json}}}, url={raw=http://localhost:8080/productos, protocol=http, host=["localhost"], port=8080, path=["productos"]}}, response=[]}
