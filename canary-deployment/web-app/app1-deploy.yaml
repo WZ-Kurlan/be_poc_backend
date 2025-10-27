@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: banorte-app
+  labels:
+    app: banorte-app
+    version: v1
+spec:
+  replicas: 1 
+  selector:
+    matchLabels:
+      app: banorte-app
+  template:
+    metadata:
+      labels:
+        app: banorte-app
+    spec:
+      containers:
+      - name: banorte-app
+        image: banorte-app:v1 
+        ports:
+        - containerPort: 5000 

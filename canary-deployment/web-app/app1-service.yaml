@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: banorte-app
+  labels:
+    app: banorte-app
+    version: v1
+spec:
+  selector:
+    app: banorte-app
+  ports:
+    - protocol: TCP
+      port: 5000
+      targetPort: 5000
+  type: ClusterIP
